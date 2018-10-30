@@ -1,3 +1,5 @@
+Clicking on the Test Rule button in the navigator window open an interface in the work window and interacts with the /rules/rule-check end point of Eiffel Intelligence. This interface can be used to test rules on events.
+
 <h3>Rule testing mechanism via "Test Rules" GUI interface</h3>
 <p>The graphical user interface for testing rules consists of two panes. Left pane is intended to upload the rule. To
     do this one will need to chose
