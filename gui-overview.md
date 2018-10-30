@@ -1,0 +1,1 @@
+Eiffel Intelligence Frontend GUI can be divided into two parts, as shown in the figure below, a navigation window and a work window.
