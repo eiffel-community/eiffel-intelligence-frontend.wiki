@@ -10,4 +10,6 @@ Menu
 
 [**Eiffel Intelligence Information**](https://github.com/eiffel-community/eiffel-intelligence-frontend/wiki/gui-overview)
 
+[**Documentation Links**](https://github.com/eiffel-community/eiffel-intelligence-frontend/wiki/gui-overview)
+
 
