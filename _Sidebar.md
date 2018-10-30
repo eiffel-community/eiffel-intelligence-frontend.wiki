@@ -1,3 +1,3 @@
 Menu
 
-[**Home**](https://github.com/Ericsson/eiffel-intelligence/wiki)
+[**Home**](https://github.com/eiffel-community/eiffel-intelligence-frontend/wiki)
