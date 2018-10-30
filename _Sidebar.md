@@ -12,4 +12,4 @@ Menu
 
 * [**Documentation Links**](https://github.com/eiffel-community/eiffel-intelligence-frontend/wiki/gui-overview)
 
-
+* [**Administration Backend Instances**](https://github.com/eiffel-community/eiffel-intelligence-frontend/wiki/Administration-backend-instances)
