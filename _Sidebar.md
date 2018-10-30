@@ -4,7 +4,7 @@ Menu
 
 [**GUI Overview**](https://github.com/eiffel-community/eiffel-intelligence-frontend/wiki/gui-overview)
 
-* [**Subscription Handling**](https://github.com/eiffel-community/eiffel-intelligence-frontend/wiki/gui-overview)
+* [**Subscription Handling**](https://github.com/eiffel-community/eiffel-intelligence-frontend/wiki/Subscription-Handling)
 
 * [**Test Rules**](https://github.com/eiffel-community/eiffel-intelligence-frontend/wiki/Test-Rules)
 
