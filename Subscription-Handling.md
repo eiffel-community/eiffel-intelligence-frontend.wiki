@@ -1,4 +1,4 @@
-Clicking on Subscription Handling element will display some buttons in main page which help perform different subscription related actions. A table may become visible, which is populates by the information about the stored (if any) subscriptions in the connected database. This view is also the default view of the Eiffel Intelligence Frontend after authentication is done (if enabled).
+Clicking on the Subscription Handling element will display some buttons in main page which help perform a number of subscription related actions. A table may become visible, which is populated by the information about the stored (if any) subscriptions in the connected database. This view is also the default view of the Eiffel Intelligence Frontend, once the authentication (if enabled)is done .
 
 #### _Add Subscription_ 
 This button opens a form with a number of fields to create a subscription through subscription endpoint (POST /subscriptions). 
