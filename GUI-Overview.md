@@ -4,7 +4,7 @@ Eiffel Intelligence Frontend GUI can be divided into two parts a navigation wind
 
 As the name suggests, navigation window provides its users one click access to the resources to interact with EI. This window contains some buttons. Clicking on any of these buttons result in either opening an interactive form in the work window or opening a new window with some information resource. Here is a brief description of all the elements present in this window:
 
-###Subscription handling###
+### Subscription handling ###
 Clicking on Subscription Handling element will display some buttons in main page which help perform different subscription related actions. A table may become visible, which is populates by the information about the stored (if any) subscriptions in the connected database. This view is also the default view of the Eiffel Intelligence Frontend after authentication is done (if enabled).
 
 ###_Add Subscription_### This button opens a form with a number of fields to create a subscription through subscription endpoint (POST /subscriptions). 
