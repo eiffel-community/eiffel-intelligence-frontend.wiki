@@ -1,1 +1,1 @@
-info
+Clicking on this element lead to showing available Eiffel Intelligence Backend instances. A specific backend instance may be selected here.
