@@ -6,7 +6,7 @@ Menu
 
 * [**Subscription Handling**](https://github.com/eiffel-community/eiffel-intelligence-frontend/wiki/Subscription-Handling)
 
-   * [**Subscription- Add Form**](https://github.com/eiffel-community/eiffel-intelligence-frontend/wiki/Subscription-Handling)
+   * [**Add Subscription**](https://github.com/eiffel-community/eiffel-intelligence-frontend/wiki/Subscription-Handling)
 
 * [**Test Rules**](https://github.com/eiffel-community/eiffel-intelligence-frontend/wiki/Test-Rules)
 
