@@ -15,4 +15,4 @@ This button indicates, through its colour, whether a backend instance is connect
 #### _Search_
 To search subscriptions with matching names in the database (displayed in the table).
 
-_More information about the subscription can be found [here](https://github.com/eiffel-community/eiffel-intelligence/wiki/Subscription-API) and [here](https://github.com/eiffel-community/eiffel-intelligence/wiki/Subscriptions)_
+**_More information about the subscription can be found [here](https://github.com/eiffel-community/eiffel-intelligence/wiki/Subscription-API) and [here](https://github.com/eiffel-community/eiffel-intelligence/wiki/Subscriptions)_**
