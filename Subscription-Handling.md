@@ -11,6 +11,8 @@ This button downloads a subscription template
 #### _Upload Subscriptions_
 This button help uploads a subscription by opening a file explorer
 #### _EI Backend Status_
-This button indicates, through its colour, whether backend is connected or not. The green colour means backend is connected while red means otherwise.
+This button indicates, through its colour, whether a backend instance is connected with frontend or not. The green colour means backend is connected while red means no instance is connected.
+#### _Search_
+To search subscriptions with matching names in the database (displayed in the table).
 
 More information about the subscription can be found [here](https://github.com/eiffel-community/eiffel-intelligence/wiki/Subscription-API) and [here](https://github.com/eiffel-community/eiffel-intelligence/wiki/Subscriptions)
