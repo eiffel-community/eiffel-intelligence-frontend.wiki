@@ -28,7 +28,7 @@ Clicking on the Test Rule element in the navigator window opens an interface in 
 <p>Let's go to an example of simple query called identifier. An identifier is the most basic expression and can be used
     to extract a
     single element from a JSON object. The return value for an identifier is the value associated with the identifier.
-    If the identifier does not exist in the JSON document, than a null value is returned.
+    If the identifier does not exist in the JSON document, then a null value is returned.
     Assume that we have such JSON object <code>{"a": {"b": {"c": {"d": "value"}}}}</code> and we need to get the string
     <code>"value"</code> from object. The JMESPath identifier will be <code>a.b.c.d</code>.
     <a href="http://jmespath.org/specification.html#identifiers">JMESPath identifier documentation</a>.</p>
