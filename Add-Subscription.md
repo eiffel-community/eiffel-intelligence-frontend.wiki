@@ -4,7 +4,7 @@ This form is used to add subscription through frontend GUI. Here is a descriptio
 
 **SubscriptionName:** A field to give a name to the current subscription. Only letters, underscore and numbers are allowed in this field.
 
-**NotificationType:** It is dropdown list with two options, i.e., REST POST and Mail Trigger, depending on how a subscriber want to be notified when a subscription is fulfilled.
+**NotificationType:** A dropdown list with two options, i.e., REST POST and Mail Trigger, depending on how a subscriber want to be notified when a subscription is fulfilled.
 
 **RestPostMediaType:** This dropdown list provides options for selecting a specific form content type. The options available in the list depends on the selected template type.
 
