@@ -6,7 +6,7 @@ This form is used to add subscription through frontend GUI. Here is a descriptio
 
 **NotificationType:** A dropdown list with two options, i.e., REST POST and Mail Trigger, depending on how a subscriber want to be notified when a subscription is fulfilled.
 
-**RestPostMediaType:** This dropdown list provides options for selecting a specific form content type. The options available in the list depends on the selected template type.
+**RestPostMediaType:** A dropdown list that provides options for selecting a specific form content type. The options available in the list depends on the selected template type.
 
 **NotificationMessage:** It is used to send a message to a specific client. The format of the message depends on the options selected in the NotificationMessage and RestPostMediaType. A button, “Add Key/Value pair”, in this field may be used to add more messages.
 
